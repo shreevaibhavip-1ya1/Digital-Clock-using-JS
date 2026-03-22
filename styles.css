@@ -1,0 +1,38 @@
+
+
+body {
+    background: magenta;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.clock {
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 6;
+    letter-spacing: 1;
+    font-weight: bold;
+    
+}
+
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.clock::after {
+    content: ':';
+    
+    animation: blink 1s steps(1) infinite;
+}
